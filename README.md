@@ -14,7 +14,7 @@
 - `ffmpeg`、`yt-dlp`（拉街景与 BGM，免登录）
 - Python 3 + Pillow；Noto Sans CJK 字体（**中文必须用 SC 字形 index=2**，默认 JP 字形汉字会怪）
 - Fish Audio API（TTS）：`FISH_AUDIO_API_KEY` 环境变量；逐句生成 mp3 后用 ffprobe 量时长排时间轴
-- 主持人 Q版素材：自备透明底抠图，表情 tag 参考 [`assets/anon-expression-tags.md`](./assets/anon-expression-tags.md)（38 张姿势/情绪/适用场景；按内容情绪选图，禁止情绪反配）
+- 主持人 Q版素材：`assets/raw/` 38 张原图 + `assets/cutout/` 36 张透明抠图，表情 tag 参考 [`assets/anon-expression-tags.md`](./assets/anon-expression-tags.md)（38 张姿势/情绪/适用场景；按内容情绪选图，禁止情绪反配）
 - 抖音创作者中心已登录账号（浏览器操作发布）
 
 ## 目录
@@ -46,4 +46,4 @@
 
 ## 说明
 
-本仓库只含工作流与代码，不含角色形象素材、音乐与街景视频；复刻者自备素材并自行确认权利。TTS 音色 ID、账号信息等通过环境变量/本地配置注入，不要写进仓库。
+音乐与街景视频不在仓库内，复刻者自备并自行确认权利；角色素材为二创形象，权利归原权利方。TTS 音色 ID、账号信息等通过环境变量/本地配置注入，不要写进仓库。
