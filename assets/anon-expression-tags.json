@@ -1,0 +1,344 @@
+[
+ {
+  "id": 1,
+  "slug": "happy-standing",
+  "desc": "开心站立",
+  "emotion": "开心/元气",
+  "use": "打招呼开场、日常播报",
+  "raw": "raw/01.webp",
+  "cutout": "cutout/01-happy-standing.png"
+ },
+ {
+  "id": 2,
+  "slug": "point-viewer",
+  "desc": "指镜头叉腰",
+  "emotion": "自信/俏皮",
+  "use": "钩子、互动提问、CTA",
+  "raw": "raw/02.webp",
+  "cutout": "cutout/02-point-viewer.png"
+ },
+ {
+  "id": 3,
+  "slug": "wink-hands-hips",
+  "desc": "叉腰眨眼",
+  "emotion": "得意/自信",
+  "use": "结论、满分、收尾",
+  "raw": "raw/03.webp",
+  "cutout": "cutout/03-wink-hands-hips.png"
+ },
+ {
+  "id": 4,
+  "slug": "pointing-side",
+  "desc": "指旁边",
+  "emotion": "兴奋介绍",
+  "use": "指PPT卡讲要点（可镜像）",
+  "raw": "raw/04.webp",
+  "cutout": "cutout/04-pointing-side.png"
+ },
+ {
+  "id": 5,
+  "slug": "praying-star-eyes",
+  "desc": "星星眼祈求",
+  "emotion": "期待/心动",
+  "use": "许愿、期待新功能、求关注",
+  "raw": "raw/05.webp",
+  "cutout": "cutout/05-praying-star-eyes.png"
+ },
+ {
+  "id": 6,
+  "slug": "excited-cheeks",
+  "desc": "捧脸兴奋",
+  "emotion": "惊喜/兴奋",
+  "use": "新模型发布、重磅消息",
+  "raw": "raw/06.webp",
+  "cutout": "cutout/06-excited-cheeks.png"
+ },
+ {
+  "id": 7,
+  "slug": "phone-serious",
+  "desc": "打电话严肃",
+  "emotion": "严肃/疲惫",
+  "use": "刚收到消息、注意事项",
+  "raw": "raw/07.webp",
+  "cutout": "cutout/07-phone-serious.png"
+ },
+ {
+  "id": 8,
+  "slug": "shy-smile",
+  "desc": "托腮害羞笑",
+  "emotion": "害羞/温柔",
+  "use": "安慰肯定、治愈句",
+  "raw": "raw/08.webp",
+  "cutout": "cutout/08-shy-smile.png"
+ },
+ {
+  "id": 9,
+  "slug": "sleepy-half-eyes",
+  "desc": "半睁眼困倦",
+  "emotion": "困/无语",
+  "use": "熬夜、疲惫、吐槽",
+  "raw": "raw/09.webp",
+  "cutout": "cutout/09-sleepy-half-eyes.png"
+ },
+ {
+  "id": 10,
+  "slug": "selfie-v",
+  "desc": "自拍比V眨眼",
+  "emotion": "活泼/可爱",
+  "use": "互动、封面、日常分享",
+  "raw": "raw/10.webp",
+  "cutout": "cutout/10-selfie-v.png"
+ },
+ {
+  "id": 11,
+  "slug": "phone-angry",
+  "desc": "打电话生气",
+  "emotion": "生气/质问",
+  "use": "翻车吐槽、质疑",
+  "raw": "raw/11.webp",
+  "cutout": "cutout/11-phone-angry.png"
+ },
+ {
+  "id": 12,
+  "slug": "arms-crossed-annoyed",
+  "desc": "抱臂不爽",
+  "emotion": "不满/傲娇",
+  "use": "吐槽、提醒避坑",
+  "raw": "raw/12.webp",
+  "cutout": "cutout/12-arms-crossed-annoyed.png"
+ },
+ {
+  "id": 13,
+  "slug": "worried-standing",
+  "desc": "担忧站立",
+  "emotion": "担忧/委屈",
+  "use": "风险提示、坏消息",
+  "raw": "raw/13.webp",
+  "cutout": "cutout/13-worried-standing.png"
+ },
+ {
+  "id": 14,
+  "slug": "sitting-phone-sad",
+  "desc": "坐地看手机低落",
+  "emotion": "低落/沉思",
+  "use": "刷手机、深夜emo",
+  "raw": "raw/14.webp",
+  "cutout": "cutout/14-sitting-phone-sad.png"
+ },
+ {
+  "id": 15,
+  "slug": "neutral-standing",
+  "desc": "平静站立",
+  "emotion": "平静/认真",
+  "use": "中性播报、过渡",
+  "raw": "raw/15.webp",
+  "cutout": "cutout/15-neutral-standing.png"
+ },
+ {
+  "id": 16,
+  "slug": "tired-annoyed",
+  "desc": "疲惫不耐",
+  "emotion": "疲惫/无奈",
+  "use": "加班、吐槽",
+  "raw": "raw/16.webp",
+  "cutout": "cutout/16-tired-annoyed.png"
+ },
+ {
+  "id": 17,
+  "slug": "determined-fists",
+  "desc": "握拳认真",
+  "emotion": "认真/决心",
+  "use": "立flag、行动号召",
+  "raw": "raw/17.webp",
+  "cutout": "cutout/17-determined-fists.png"
+ },
+ {
+  "id": 18,
+  "slug": "angry-hands-hips",
+  "desc": "叉腰生气",
+  "emotion": "生气/不满",
+  "use": "批评、翻车",
+  "raw": "raw/18.webp",
+  "cutout": "cutout/18-angry-hands-hips.png"
+ },
+ {
+  "id": 19,
+  "slug": "smug-smile",
+  "desc": "得意坏笑",
+  "emotion": "得意/腹黑",
+  "use": "小技巧、偷偷告诉你",
+  "raw": "raw/19.webp",
+  "cutout": "cutout/19-smug-smile.png"
+ },
+ {
+  "id": 20,
+  "slug": "presenting-hand",
+  "desc": "掌心介绍",
+  "emotion": "热情介绍",
+  "use": "介绍新工具/新功能",
+  "raw": "raw/20.webp",
+  "cutout": "cutout/20-presenting-hand.png"
+ },
+ {
+  "id": 21,
+  "slug": "pointing-forward",
+  "desc": "指向前方惊讶",
+  "emotion": "惊讶/发现",
+  "use": "发现好东西、重点强调",
+  "raw": "raw/21.webp",
+  "cutout": "cutout/21-pointing-forward.png"
+ },
+ {
+  "id": 22,
+  "slug": "phone-focused",
+  "desc": "低头看手机专注",
+  "emotion": "专注/认真",
+  "use": "查资料、看资讯",
+  "raw": "raw/22.webp",
+  "cutout": "cutout/22-phone-focused.png"
+ },
+ {
+  "id": 23,
+  "slug": "sofa-phone",
+  "desc": "沙发看手机(场景图)",
+  "emotion": "放松/专注",
+  "use": "场景图，不抠图；居家日常",
+  "raw": "raw/23.webp",
+  "cutout": null
+ },
+ {
+  "id": 24,
+  "slug": "sofa-phone-2",
+  "desc": "沙发看手机2(场景图)",
+  "emotion": "放松",
+  "use": "场景图，不抠图；居家日常",
+  "raw": "raw/24.webp",
+  "cutout": null
+ },
+ {
+  "id": 25,
+  "slug": "stool-phone",
+  "desc": "坐凳看手机",
+  "emotion": "专注/乖巧",
+  "use": "看资讯、等待",
+  "raw": "raw/25.webp",
+  "cutout": "cutout/25-stool-phone.png"
+ },
+ {
+  "id": 26,
+  "slug": "blissful-cheeks",
+  "desc": "闭眼幸福捧脸",
+  "emotion": "幸福/满足",
+  "use": "治愈、好吃好喝、满足",
+  "raw": "raw/26.webp",
+  "cutout": "cutout/26-blissful-cheeks.png"
+ },
+ {
+  "id": 27,
+  "slug": "hugging-knees-sad",
+  "desc": "抱膝难过",
+  "emotion": "难过/委屈",
+  "use": "低落、安慰陪伴",
+  "raw": "raw/27.webp",
+  "cutout": "cutout/27-hugging-knees-sad.png"
+ },
+ {
+  "id": 28,
+  "slug": "praying-worried",
+  "desc": "祈求担忧",
+  "emotion": "紧张/祈求",
+  "use": "等待结果、抽选",
+  "raw": "raw/28.webp",
+  "cutout": "cutout/28-praying-worried.png"
+ },
+ {
+  "id": 29,
+  "slug": "speechless",
+  "desc": "闭眼无语",
+  "emotion": "无语/省略",
+  "use": "吐槽、无话可说",
+  "raw": "raw/29.webp",
+  "cutout": "cutout/29-speechless.png"
+ },
+ {
+  "id": 30,
+  "slug": "dizzy-spiral",
+  "desc": "蚊香眼晕",
+  "emotion": "晕/懵",
+  "use": "信息量太大、看不懂",
+  "raw": "raw/30.webp",
+  "cutout": "cutout/30-dizzy-spiral.png"
+ },
+ {
+  "id": 31,
+  "slug": "sleepy-standing",
+  "desc": "闭眼犯困",
+  "emotion": "困倦",
+  "use": "早起、熬夜、午休",
+  "raw": "raw/31.webp",
+  "cutout": "cutout/31-sleepy-standing.png"
+ },
+ {
+  "id": 32,
+  "slug": "pleading",
+  "desc": "双手祈求委屈",
+  "emotion": "委屈/祈求",
+  "use": "求放过、风险",
+  "raw": "raw/32.webp",
+  "cutout": "cutout/32-pleading.png"
+ },
+ {
+  "id": 33,
+  "slug": "blushing-worried",
+  "desc": "脸红担忧",
+  "emotion": "害羞/担忧",
+  "use": "不好意思、提醒",
+  "raw": "raw/33.webp",
+  "cutout": "cutout/33-blushing-worried.png"
+ },
+ {
+  "id": 34,
+  "slug": "glasses-book",
+  "desc": "眼镜抱书学霸",
+  "emotion": "聪明/认真",
+  "use": "讲原理、论文、硬核技术",
+  "raw": "raw/34.webp",
+  "cutout": "cutout/34-glasses-book.png"
+ },
+ {
+  "id": 35,
+  "slug": "proud-fist",
+  "desc": "闭眼得意握拳",
+  "emotion": "得意/满足",
+  "use": "达成目标、满分",
+  "raw": "raw/35.webp",
+  "cutout": "cutout/35-proud-fist.png"
+ },
+ {
+  "id": 36,
+  "slug": "deadpan",
+  "desc": "面无表情",
+  "emotion": "淡定/无语",
+  "use": "冷吐槽、平静播报",
+  "raw": "raw/36.webp",
+  "cutout": "cutout/36-deadpan.png"
+ },
+ {
+  "id": 37,
+  "slug": "blank-stare",
+  "desc": "豆豆眼呆",
+  "emotion": "呆萌/懵",
+  "use": "懵圈、冷场",
+  "raw": "raw/37.webp",
+  "cutout": "cutout/37-blank-stare.png"
+ },
+ {
+  "id": 38,
+  "slug": "gentle-praying",
+  "desc": "闭眼温柔祈祷",
+  "emotion": "温柔/祝福",
+  "use": "祝福收尾、晚安早安",
+  "raw": "raw/38.webp",
+  "cutout": "cutout/38-gentle-praying.png"
+ }
+]
